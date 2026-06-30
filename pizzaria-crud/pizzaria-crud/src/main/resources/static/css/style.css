@@ -1,0 +1,196 @@
+/*=========================================
+        FAZBEAR ENTERTAINMENT
+       Freddy's Pizza Manager
+=========================================*/
+
+/* ---------- PALETA ---------- */
+
+:root{
+    --pizza-red:#8B1E1E;
+    --pizza-orange:#D35400;
+    --pizza-yellow:#F4B400;
+    --pizza-cream:#FFF8E7;
+    --pizza-dark:#2C2C2C;
+    --pizza-brown:#5D4037;
+
+    --fazbear-gold:#FFD54F;
+    --fazbear-shadow:rgba(0,0,0,.18);
+    --fazbear-shadow-hover:rgba(0,0,0,.30);
+}
+
+body{
+    background:var(--pizza-cream);
+    color:var(--pizza-dark);
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+}
+
+.navbar{
+    background:linear-gradient(
+            90deg,
+            var(--pizza-red),
+            var(--pizza-orange)
+    );
+    box-shadow:0 6px 18px rgba(0,0,0,.25);
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:600;
+}
+
+.nav-link:hover{
+    color:var(--fazbear-gold) !important;
+}
+
+.hero{
+    padding:55px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    color:var(--pizza-red);
+    font-size:3rem;
+    font-weight:800;
+}
+
+.hero p{
+    color:var(--pizza-brown);
+}
+
+.card{
+    background:white;
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.30s;
+    box-shadow:0 5px 18px var(--fazbear-shadow);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 14px 30px var(--fazbear-shadow-hover);
+}
+
+.card-icon{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+.fazbear-card{
+    border-left:6px solid var(--pizza-orange);
+}
+
+.fazbear-header{
+
+    background:linear-gradient(
+            90deg,
+            var(--pizza-red),
+            var(--pizza-orange)
+    );
+    color:white;
+
+}
+
+.btn-primary{
+    background:var(--pizza-orange);
+    border:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:.25s;
+}
+
+.btn-primary:hover{
+    background:var(--pizza-red);
+    transform:scale(1.04);
+}
+
+.btn-secondary{
+    border-radius:10px;
+}
+
+.btn-warning{
+    background:var(--pizza-yellow);
+    border:none;
+}
+
+.table{
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table-dark{
+    background:linear-gradient(
+            90deg,
+            var(--pizza-red),
+            var(--pizza-orange)
+    );
+}
+
+.table-hover tbody tr:hover{
+    background:#FFF3CD;
+}
+
+.form-control{
+    border-radius:10px;
+    border:2px solid #E0E0E0;
+}
+
+.form-control:focus{
+    border-color:var(--pizza-orange);
+    box-shadow:0 0 10px rgba(211,84,0,.25);
+}
+
+footer{
+    background:var(--pizza-dark);
+    color:white;
+    padding:25px;
+    margin-top:70px;
+    text-align:center;
+}
+
+.page-title{
+    color:var(--pizza-red);
+    font-weight:700;
+}
+
+.page-subtitle{
+    color:var(--pizza-brown);
+    margin-bottom:25px;
+}
+
+.page-banner{
+    background:white;
+    border-left:8px solid var(--pizza-orange);
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:35px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.brand-title{
+    font-size:1.45rem;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.brand-subtitle{
+    color:#FFD54F;
+    font-size:.80rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.dashboard-card{
+    min-height:230px;
+}
+
+.card-body {
+    height: 320px;
+}
